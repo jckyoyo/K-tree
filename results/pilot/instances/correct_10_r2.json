@@ -1,0 +1,69 @@
+{
+  "name": "correct_10_r2",
+  "k": 2,
+  "r": 2,
+  "delta": 3,
+  "metadata": {},
+  "graph": {
+    "n": 6,
+    "name": "grid_2x3_q1_s1010",
+    "metadata": {
+      "family": "grid_shortcuts",
+      "rows": 2,
+      "cols": 3,
+      "shortcuts": 1,
+      "seed": 1010,
+      "weight_mode": "ties"
+    },
+    "edges": [
+      {
+        "u": 0,
+        "v": 1,
+        "weight": 2,
+        "label": "e0"
+      },
+      {
+        "u": 0,
+        "v": 3,
+        "weight": 4,
+        "label": "e1"
+      },
+      {
+        "u": 0,
+        "v": 5,
+        "weight": 2,
+        "label": "e2"
+      },
+      {
+        "u": 1,
+        "v": 2,
+        "weight": 1,
+        "label": "e3"
+      },
+      {
+        "u": 1,
+        "v": 4,
+        "weight": 3,
+        "label": "e4"
+      },
+      {
+        "u": 2,
+        "v": 5,
+        "weight": 3,
+        "label": "e5"
+      },
+      {
+        "u": 3,
+        "v": 4,
+        "weight": 2,
+        "label": "e6"
+      },
+      {
+        "u": 4,
+        "v": 5,
+        "weight": 4,
+        "label": "e7"
+      }
+    ]
+  }
+}

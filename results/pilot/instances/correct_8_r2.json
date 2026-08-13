@@ -1,0 +1,67 @@
+{
+  "name": "correct_8_r2",
+  "k": 2,
+  "r": 2,
+  "delta": 3,
+  "metadata": {},
+  "graph": {
+    "n": 5,
+    "name": "er_n5_p0.65_s1008",
+    "metadata": {
+      "family": "erdos_renyi",
+      "p": 0.65,
+      "seed": 1008,
+      "weight_mode": "ties"
+    },
+    "edges": [
+      {
+        "u": 0,
+        "v": 1,
+        "weight": 2,
+        "label": "e0"
+      },
+      {
+        "u": 0,
+        "v": 3,
+        "weight": 4,
+        "label": "e1"
+      },
+      {
+        "u": 0,
+        "v": 4,
+        "weight": 2,
+        "label": "e2"
+      },
+      {
+        "u": 1,
+        "v": 2,
+        "weight": 1,
+        "label": "e3"
+      },
+      {
+        "u": 1,
+        "v": 3,
+        "weight": 2,
+        "label": "e4"
+      },
+      {
+        "u": 1,
+        "v": 4,
+        "weight": 2,
+        "label": "e5"
+      },
+      {
+        "u": 2,
+        "v": 3,
+        "weight": 1,
+        "label": "e6"
+      },
+      {
+        "u": 3,
+        "v": 4,
+        "weight": 2,
+        "label": "e7"
+      }
+    ]
+  }
+}

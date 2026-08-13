@@ -1,0 +1,199 @@
+{
+  "name": "r2scale_erdos_renyi_n12",
+  "k": 2,
+  "r": 2,
+  "delta": 8,
+  "metadata": {},
+  "graph": {
+    "n": 12,
+    "name": "er_n12_p0.35_s6001",
+    "metadata": {
+      "family": "erdos_renyi",
+      "p": 0.35,
+      "seed": 6001,
+      "weight_mode": "uniform"
+    },
+    "edges": [
+      {
+        "u": 0,
+        "v": 1,
+        "weight": 42,
+        "label": "e0"
+      },
+      {
+        "u": 0,
+        "v": 2,
+        "weight": 41,
+        "label": "e1"
+      },
+      {
+        "u": 0,
+        "v": 3,
+        "weight": 91,
+        "label": "e2"
+      },
+      {
+        "u": 0,
+        "v": 5,
+        "weight": 36,
+        "label": "e3"
+      },
+      {
+        "u": 0,
+        "v": 6,
+        "weight": 32,
+        "label": "e4"
+      },
+      {
+        "u": 1,
+        "v": 4,
+        "weight": 56,
+        "label": "e5"
+      },
+      {
+        "u": 1,
+        "v": 5,
+        "weight": 86,
+        "label": "e6"
+      },
+      {
+        "u": 1,
+        "v": 6,
+        "weight": 46,
+        "label": "e7"
+      },
+      {
+        "u": 1,
+        "v": 9,
+        "weight": 42,
+        "label": "e8"
+      },
+      {
+        "u": 2,
+        "v": 3,
+        "weight": 6,
+        "label": "e9"
+      },
+      {
+        "u": 2,
+        "v": 5,
+        "weight": 42,
+        "label": "e10"
+      },
+      {
+        "u": 2,
+        "v": 6,
+        "weight": 34,
+        "label": "e11"
+      },
+      {
+        "u": 2,
+        "v": 7,
+        "weight": 16,
+        "label": "e12"
+      },
+      {
+        "u": 2,
+        "v": 9,
+        "weight": 92,
+        "label": "e13"
+      },
+      {
+        "u": 3,
+        "v": 4,
+        "weight": 69,
+        "label": "e14"
+      },
+      {
+        "u": 3,
+        "v": 5,
+        "weight": 58,
+        "label": "e15"
+      },
+      {
+        "u": 3,
+        "v": 6,
+        "weight": 43,
+        "label": "e16"
+      },
+      {
+        "u": 3,
+        "v": 8,
+        "weight": 42,
+        "label": "e17"
+      },
+      {
+        "u": 4,
+        "v": 6,
+        "weight": 4,
+        "label": "e18"
+      },
+      {
+        "u": 4,
+        "v": 10,
+        "weight": 55,
+        "label": "e19"
+      },
+      {
+        "u": 5,
+        "v": 7,
+        "weight": 20,
+        "label": "e20"
+      },
+      {
+        "u": 5,
+        "v": 9,
+        "weight": 34,
+        "label": "e21"
+      },
+      {
+        "u": 6,
+        "v": 7,
+        "weight": 46,
+        "label": "e22"
+      },
+      {
+        "u": 6,
+        "v": 9,
+        "weight": 1,
+        "label": "e23"
+      },
+      {
+        "u": 6,
+        "v": 10,
+        "weight": 87,
+        "label": "e24"
+      },
+      {
+        "u": 6,
+        "v": 11,
+        "weight": 25,
+        "label": "e25"
+      },
+      {
+        "u": 7,
+        "v": 8,
+        "weight": 91,
+        "label": "e26"
+      },
+      {
+        "u": 7,
+        "v": 11,
+        "weight": 53,
+        "label": "e27"
+      },
+      {
+        "u": 8,
+        "v": 9,
+        "weight": 34,
+        "label": "e28"
+      },
+      {
+        "u": 8,
+        "v": 10,
+        "weight": 9,
+        "label": "e29"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+[project]
+name = "kspanning-experiments"
+version = "0.1.0"
+description = "Experiments for spanning-tree families with bounded edge multiplicity and shared-edge budget"
+requires-python = ">=3.11"
+
+[tool.unittest]
+start-directory = "tests"
+

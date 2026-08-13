@@ -1,0 +1,97 @@
+{
+  "name": "r2scale_erdos_renyi_n8",
+  "k": 2,
+  "r": 2,
+  "delta": 8,
+  "metadata": {},
+  "graph": {
+    "n": 8,
+    "name": "er_n8_p0.35_s6000",
+    "metadata": {
+      "family": "erdos_renyi",
+      "p": 0.35,
+      "seed": 6000,
+      "weight_mode": "uniform"
+    },
+    "edges": [
+      {
+        "u": 0,
+        "v": 1,
+        "weight": 35,
+        "label": "e0"
+      },
+      {
+        "u": 0,
+        "v": 3,
+        "weight": 4,
+        "label": "e1"
+      },
+      {
+        "u": 0,
+        "v": 5,
+        "weight": 44,
+        "label": "e2"
+      },
+      {
+        "u": 1,
+        "v": 2,
+        "weight": 72,
+        "label": "e3"
+      },
+      {
+        "u": 1,
+        "v": 4,
+        "weight": 95,
+        "label": "e4"
+      },
+      {
+        "u": 1,
+        "v": 7,
+        "weight": 50,
+        "label": "e5"
+      },
+      {
+        "u": 2,
+        "v": 3,
+        "weight": 94,
+        "label": "e6"
+      },
+      {
+        "u": 2,
+        "v": 5,
+        "weight": 52,
+        "label": "e7"
+      },
+      {
+        "u": 3,
+        "v": 6,
+        "weight": 80,
+        "label": "e8"
+      },
+      {
+        "u": 3,
+        "v": 7,
+        "weight": 49,
+        "label": "e9"
+      },
+      {
+        "u": 4,
+        "v": 5,
+        "weight": 65,
+        "label": "e10"
+      },
+      {
+        "u": 4,
+        "v": 6,
+        "weight": 65,
+        "label": "e11"
+      },
+      {
+        "u": 5,
+        "v": 6,
+        "weight": 36,
+        "label": "e12"
+      }
+    ]
+  }
+}

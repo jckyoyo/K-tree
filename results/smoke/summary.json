@@ -1,0 +1,83 @@
+{
+  "run_name": "smoke",
+  "records": 32,
+  "status_counts": {
+    "optimal": 20,
+    "limit": 2,
+    "infeasible": 2,
+    "measurement": 8
+  },
+  "wall_seconds": 98.1872935295105,
+  "gurobi_cl": "C:\\gurobi1301\\win64\\bin\\gurobi_cl.EXE",
+  "config": {
+    "run_name": "smoke",
+    "solver": {
+      "time_limit": 15,
+      "threads": 1
+    },
+    "experiments": {
+      "correctness": {
+        "enabled": true,
+        "instances": 2,
+        "n": 4,
+        "p": 0.65,
+        "delta": 2,
+        "max_trees": 1000,
+        "max_families": 300000,
+        "parity_max_m": 6,
+        "max_parity_candidates": 300000
+      },
+      "budget_curve": {
+        "enabled": true,
+        "n": 7,
+        "k": 2,
+        "r": 3,
+        "radius": 0.55,
+        "seed": 22,
+        "max_delta": 6,
+        "step": 1
+      },
+      "mds_compression": {
+        "enabled": true,
+        "n_values": [
+          5,
+          7
+        ],
+        "p": 0.6,
+        "k": 2,
+        "materialize": true
+      },
+      "source_defect": {
+        "enabled": true,
+        "trials": 2,
+        "n": 3,
+        "p": 1.0,
+        "k": 1,
+        "delta": 3,
+        "greedy_repetitions": 8,
+        "max_nodes": 500000
+      },
+      "r2_scaling": {
+        "enabled": true,
+        "n_values": [
+          6,
+          8
+        ],
+        "p": 0.5,
+        "k": 2,
+        "delta": 4,
+        "weight_mode": "ties"
+      },
+      "hardness": {
+        "enabled": true,
+        "r0": 4,
+        "k": 5,
+        "q_values": [
+          1
+        ],
+        "extra_sets": 0
+      }
+    }
+  },
+  "methodological_note": "MILP formulations are exact reference implementations, not implementations of Frank or Iwata-Kobayashi."
+}

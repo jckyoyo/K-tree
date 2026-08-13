@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="30" text-anchor="middle" font-family="sans-serif" font-size="20">r=2 reference-formulation scaling</text>
+<line x1="90.00" y1="60" x2="90.00" y2="445" stroke="#e5e7eb"/>
+<text x="90.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">10</text>
+<line x1="90" y1="445.00" x2="870" y2="445.00" stroke="#e5e7eb"/>
+<text x="78" y="449.00" text-anchor="end" font-family="sans-serif" font-size="12">0.0208</text>
+<line x1="246.00" y1="60" x2="246.00" y2="445" stroke="#e5e7eb"/>
+<text x="246.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">14</text>
+<line x1="90" y1="368.00" x2="870" y2="368.00" stroke="#e5e7eb"/>
+<text x="78" y="372.00" text-anchor="end" font-family="sans-serif" font-size="12">0.0362</text>
+<line x1="402.00" y1="60" x2="402.00" y2="445" stroke="#e5e7eb"/>
+<text x="402.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">18</text>
+<line x1="90" y1="291.00" x2="870" y2="291.00" stroke="#e5e7eb"/>
+<text x="78" y="295.00" text-anchor="end" font-family="sans-serif" font-size="12">0.0517</text>
+<line x1="558.00" y1="60" x2="558.00" y2="445" stroke="#e5e7eb"/>
+<text x="558.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">22</text>
+<line x1="90" y1="214.00" x2="870" y2="214.00" stroke="#e5e7eb"/>
+<text x="78" y="218.00" text-anchor="end" font-family="sans-serif" font-size="12">0.0671</text>
+<line x1="714.00" y1="60" x2="714.00" y2="445" stroke="#e5e7eb"/>
+<text x="714.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">26</text>
+<line x1="90" y1="137.00" x2="870" y2="137.00" stroke="#e5e7eb"/>
+<text x="78" y="141.00" text-anchor="end" font-family="sans-serif" font-size="12">0.0825</text>
+<line x1="870.00" y1="60" x2="870.00" y2="445" stroke="#e5e7eb"/>
+<text x="870.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">30</text>
+<line x1="90" y1="60.00" x2="870" y2="60.00" stroke="#e5e7eb"/>
+<text x="78" y="64.00" text-anchor="end" font-family="sans-serif" font-size="12">0.098</text>
+<line x1="90" y1="445" x2="870" y2="445" stroke="#111827"/>
+<line x1="90" y1="60" x2="90" y2="445" stroke="#111827"/>
+<text x="480.0" y="502" text-anchor="middle" font-family="sans-serif" font-size="14">edges m</text>
+<text transform="translate(22 252.5) rotate(-90)" text-anchor="middle" font-family="sans-serif" font-size="14">wall time (seconds)</text>
+<polyline points="90.00,409.36 207.00,376.62 246.00,418.45 363.00,406.47 519.00,245.84 714.00,213.78 792.00,253.49 870.00,316.67" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="90.00" cy="409.36" r="4" fill="#2563eb"/>
+<circle cx="207.00" cy="376.62" r="4" fill="#2563eb"/>
+<circle cx="246.00" cy="418.45" r="4" fill="#2563eb"/>
+<circle cx="363.00" cy="406.47" r="4" fill="#2563eb"/>
+<circle cx="519.00" cy="245.84" r="4" fill="#2563eb"/>
+<circle cx="714.00" cy="213.78" r="4" fill="#2563eb"/>
+<circle cx="792.00" cy="253.49" r="4" fill="#2563eb"/>
+<circle cx="870.00" cy="316.67" r="4" fill="#2563eb"/>
+<line x1="102" y1="60" x2="124" y2="60" stroke="#2563eb" stroke-width="3"/>
+<text x="130" y="64" font-family="sans-serif" font-size="12">direct_milp</text>
+<polyline points="90.00,392.83 207.00,350.88 246.00,399.99 363.00,392.89 519.00,243.82 714.00,86.55 792.00,195.54 870.00,271.55" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="90.00" cy="392.83" r="4" fill="#dc2626"/>
+<circle cx="207.00" cy="350.88" r="4" fill="#dc2626"/>
+<circle cx="246.00" cy="399.99" r="4" fill="#dc2626"/>
+<circle cx="363.00" cy="392.89" r="4" fill="#dc2626"/>
+<circle cx="519.00" cy="243.82" r="4" fill="#dc2626"/>
+<circle cx="714.00" cy="86.55" r="4" fill="#dc2626"/>
+<circle cx="792.00" cy="195.54" r="4" fill="#dc2626"/>
+<circle cx="870.00" cy="271.55" r="4" fill="#dc2626"/>
+<line x1="102" y1="78" x2="124" y2="78" stroke="#dc2626" stroke-width="3"/>
+<text x="130" y="82" font-family="sans-serif" font-size="12">r2_copy_milp</text>
+</svg>

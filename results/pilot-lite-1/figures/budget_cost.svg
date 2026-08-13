@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="30" text-anchor="middle" font-family="sans-serif" font-size="20">Optimal cost versus shared-edge budget</text>
+<line x1="90.00" y1="60" x2="90.00" y2="445" stroke="#e5e7eb"/>
+<text x="90.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">0</text>
+<line x1="90" y1="445.00" x2="870" y2="445.00" stroke="#e5e7eb"/>
+<text x="78" y="449.00" text-anchor="end" font-family="sans-serif" font-size="12">-251</text>
+<line x1="246.00" y1="60" x2="246.00" y2="445" stroke="#e5e7eb"/>
+<text x="246.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">1.2</text>
+<line x1="90" y1="368.00" x2="870" y2="368.00" stroke="#e5e7eb"/>
+<text x="78" y="372.00" text-anchor="end" font-family="sans-serif" font-size="12">1.15e+03</text>
+<line x1="402.00" y1="60" x2="402.00" y2="445" stroke="#e5e7eb"/>
+<text x="402.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">2.4</text>
+<line x1="90" y1="291.00" x2="870" y2="291.00" stroke="#e5e7eb"/>
+<text x="78" y="295.00" text-anchor="end" font-family="sans-serif" font-size="12">2.54e+03</text>
+<line x1="558.00" y1="60" x2="558.00" y2="445" stroke="#e5e7eb"/>
+<text x="558.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">3.6</text>
+<line x1="90" y1="214.00" x2="870" y2="214.00" stroke="#e5e7eb"/>
+<text x="78" y="218.00" text-anchor="end" font-family="sans-serif" font-size="12">3.94e+03</text>
+<line x1="714.00" y1="60" x2="714.00" y2="445" stroke="#e5e7eb"/>
+<text x="714.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">4.8</text>
+<line x1="90" y1="137.00" x2="870" y2="137.00" stroke="#e5e7eb"/>
+<text x="78" y="141.00" text-anchor="end" font-family="sans-serif" font-size="12">5.34e+03</text>
+<line x1="870.00" y1="60" x2="870.00" y2="445" stroke="#e5e7eb"/>
+<text x="870.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">6</text>
+<line x1="90" y1="60.00" x2="870" y2="60.00" stroke="#e5e7eb"/>
+<text x="78" y="64.00" text-anchor="end" font-family="sans-serif" font-size="12">6.73e+03</text>
+<line x1="90" y1="445" x2="870" y2="445" stroke="#111827"/>
+<line x1="90" y1="60" x2="90" y2="445" stroke="#111827"/>
+<text x="480.0" y="502" text-anchor="middle" font-family="sans-serif" font-size="14">delta</text>
+<text transform="translate(22 252.5) rotate(-90)" text-anchor="middle" font-family="sans-serif" font-size="14">optimal multiplicity cost</text>
+<polyline points="90.00,403.40 350.00,410.46 610.00,415.64 870.00,418.45" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="90.00" cy="403.40" r="4" fill="#2563eb"/>
+<circle cx="350.00" cy="410.46" r="4" fill="#2563eb"/>
+<circle cx="610.00" cy="415.64" r="4" fill="#2563eb"/>
+<circle cx="870.00" cy="418.45" r="4" fill="#2563eb"/>
+<line x1="102" y1="60" x2="124" y2="60" stroke="#2563eb" stroke-width="3"/>
+<text x="130" y="64" font-family="sans-serif" font-size="12">er_n8_p0.45_s23</text>
+<polyline points="610.00,86.55 870.00,104.19" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="610.00" cy="86.55" r="4" fill="#dc2626"/>
+<circle cx="870.00" cy="104.19" r="4" fill="#dc2626"/>
+<line x1="102" y1="78" x2="124" y2="78" stroke="#dc2626" stroke-width="3"/>
+<text x="130" y="82" font-family="sans-serif" font-size="12">geo_n8_r0.52_s22</text>
+<polyline points="350.00,395.58 610.00,402.63 870.00,405.72" fill="none" stroke="#059669" stroke-width="2.5"/>
+<circle cx="350.00" cy="395.58" r="4" fill="#059669"/>
+<circle cx="610.00" cy="402.63" r="4" fill="#059669"/>
+<circle cx="870.00" cy="405.72" r="4" fill="#059669"/>
+<line x1="102" y1="96" x2="124" y2="96" stroke="#059669" stroke-width="3"/>
+<text x="130" y="100" font-family="sans-serif" font-size="12">grid_2x4_q3_s24</text>
+<polyline points="90.00,391.28 350.00,398.88 610.00,403.18 870.00,404.50" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<circle cx="90.00" cy="391.28" r="4" fill="#7c3aed"/>
+<circle cx="350.00" cy="398.88" r="4" fill="#7c3aed"/>
+<circle cx="610.00" cy="403.18" r="4" fill="#7c3aed"/>
+<circle cx="870.00" cy="404.50" r="4" fill="#7c3aed"/>
+<line x1="102" y1="114" x2="124" y2="114" stroke="#7c3aed" stroke-width="3"/>
+<text x="130" y="118" font-family="sans-serif" font-size="12">planted_n8_k2_r3_d4_s25</text>
+</svg>

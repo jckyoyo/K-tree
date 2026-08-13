@@ -1,0 +1,84 @@
+{
+  "name": "correct_11_r3",
+  "k": 2,
+  "r": 3,
+  "delta": 3,
+  "metadata": {},
+  "graph": {
+    "n": 5,
+    "name": "planted_n5_k2_r3_d3_s1011",
+    "metadata": {
+      "family": "planted",
+      "seed": 1011,
+      "k": 2,
+      "r": 3,
+      "requested_delta": 3,
+      "planted_shared": 2,
+      "planted_trees": [
+        [
+          3,
+          0,
+          4,
+          6
+        ],
+        [
+          3,
+          2,
+          1,
+          6
+        ]
+      ],
+      "weight_mode": "ties"
+    },
+    "edges": [
+      {
+        "u": 0,
+        "v": 1,
+        "weight": 1,
+        "label": "e0"
+      },
+      {
+        "u": 0,
+        "v": 2,
+        "weight": 4,
+        "label": "e1"
+      },
+      {
+        "u": 0,
+        "v": 3,
+        "weight": 3,
+        "label": "e2"
+      },
+      {
+        "u": 1,
+        "v": 3,
+        "weight": 4,
+        "label": "e3"
+      },
+      {
+        "u": 1,
+        "v": 4,
+        "weight": 1,
+        "label": "e4"
+      },
+      {
+        "u": 2,
+        "v": 3,
+        "weight": 4,
+        "label": "e5"
+      },
+      {
+        "u": 2,
+        "v": 4,
+        "weight": 2,
+        "label": "e6"
+      },
+      {
+        "u": 3,
+        "v": 4,
+        "weight": 1,
+        "label": "e7"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": "budget_er_n8_p0.45_s23_d0",
+  "k": 2,
+  "r": 3,
+  "delta": 0,
+  "metadata": {},
+  "graph": {
+    "n": 8,
+    "name": "er_n8_p0.45_s23",
+    "metadata": {
+      "family": "erdos_renyi",
+      "p": 0.45,
+      "seed": 23,
+      "weight_mode": "uniform"
+    },
+    "edges": [
+      {
+        "u": 0,
+        "v": 1,
+        "weight": 58,
+        "label": "e0"
+      },
+      {
+        "u": 0,
+        "v": 2,
+        "weight": 87,
+        "label": "e1"
+      },
+      {
+        "u": 0,
+        "v": 3,
+        "weight": 83,
+        "label": "e2"
+      },
+      {
+        "u": 0,
+        "v": 4,
+        "weight": 21,
+        "label": "e3"
+      },
+      {
+        "u": 0,
+        "v": 7,
+        "weight": 24,
+        "label": "e4"
+      },
+      {
+        "u": 1,
+        "v": 4,
+        "weight": 23,
+        "label": "e5"
+      },
+      {
+        "u": 1,
+        "v": 6,
+        "weight": 69,
+        "label": "e6"
+      },
+      {
+        "u": 2,
+        "v": 3,
+        "weight": 42,
+        "label": "e7"
+      },
+      {
+        "u": 2,
+        "v": 4,
+        "weight": 87,
+        "label": "e8"
+      },
+      {
+        "u": 2,
+        "v": 5,
+        "weight": 67,
+        "label": "e9"
+      },
+      {
+        "u": 2,
+        "v": 6,
+        "weight": 26,
+        "label": "e10"
+      },
+      {
+        "u": 2,
+        "v": 7,
+        "weight": 75,
+        "label": "e11"
+      },
+      {
+        "u": 3,
+        "v": 5,
+        "weight": 15,
+        "label": "e12"
+      },
+      {
+        "u": 3,
+        "v": 6,
+        "weight": 11,
+        "label": "e13"
+      },
+      {
+        "u": 4,
+        "v": 5,
+        "weight": 13,
+        "label": "e14"
+      },
+      {
+        "u": 4,
+        "v": 7,
+        "weight": 55,
+        "label": "e15"
+      },
+      {
+        "u": 5,
+        "v": 7,
+        "weight": 5,
+        "label": "e16"
+      }
+    ]
+  }
+}

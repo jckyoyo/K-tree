@@ -1,0 +1,36 @@
+{
+  "records": 71,
+  "completed_experiments": [
+    "correctness",
+    "budget_curve",
+    "mds_compression",
+    "source_defect",
+    "r2_scaling",
+    "hardness"
+  ],
+  "last_record": {
+    "experiment": "hardness",
+    "instance": "hard_q2_no",
+    "family": "exact_cover_reduction",
+    "n": 24,
+    "m": 109,
+    "k": 5,
+    "r": 4,
+    "delta": 2,
+    "method": "direct_milp",
+    "status": "time_limit",
+    "objective": "",
+    "runtime_seconds": 10.029776999988826,
+    "solver_nodes": 2906.0,
+    "best_bound": "",
+    "gap": "",
+    "shared_edges": "",
+    "max_multiplicity": "",
+    "validation_errors": "",
+    "q": 2,
+    "xcd_yes": false,
+    "global_identity_lhs": 6,
+    "global_identity_rhs": 6
+  },
+  "updated_at": "2026-08-13T09:50:36"
+}

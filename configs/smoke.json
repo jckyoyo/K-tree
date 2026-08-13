@@ -1,0 +1,22 @@
+{
+  "run_name": "smoke",
+  "solver": {"time_limit": 15, "threads": 1},
+  "experiments": {
+    "correctness": {
+      "enabled": true,
+      "instances": 2,
+      "n": 4,
+      "p": 0.65,
+      "delta": 2,
+      "max_trees": 1000,
+      "max_families": 300000,
+      "parity_max_m": 6,
+      "max_parity_candidates": 300000
+    },
+    "budget_curve": {"enabled": true, "n": 7, "k": 2, "r": 3, "radius": 0.55, "seed": 22, "max_delta": 6, "step": 1},
+    "mds_compression": {"enabled": true, "n_values": [5, 7], "p": 0.6, "k": 2, "materialize": true},
+    "source_defect": {"enabled": true, "trials": 2, "n": 3, "p": 1.0, "k": 2, "delta": 1, "greedy_repetitions": 8, "max_nodes": 500000},
+    "r2_scaling": {"enabled": true, "n_values": [6, 8], "p": 0.5, "k": 2, "delta": 4, "weight_mode": "ties"},
+    "hardness": {"enabled": true, "r0": 4, "k": 5, "q_values": [1, 2], "extra_sets": 0}
+  }
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="30" text-anchor="middle" font-family="sans-serif" font-size="20">MDS compression savings</text>
+<line x1="90.00" y1="60" x2="90.00" y2="445" stroke="#e5e7eb"/>
+<text x="90.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">0</text>
+<line x1="90" y1="445.00" x2="870" y2="445.00" stroke="#e5e7eb"/>
+<text x="78" y="449.00" text-anchor="end" font-family="sans-serif" font-size="12">-6.24</text>
+<line x1="246.00" y1="60" x2="246.00" y2="445" stroke="#e5e7eb"/>
+<text x="246.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">5.4</text>
+<line x1="90" y1="368.00" x2="870" y2="368.00" stroke="#e5e7eb"/>
+<text x="78" y="372.00" text-anchor="end" font-family="sans-serif" font-size="12">11.9</text>
+<line x1="402.00" y1="60" x2="402.00" y2="445" stroke="#e5e7eb"/>
+<text x="402.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">10.8</text>
+<line x1="90" y1="291.00" x2="870" y2="291.00" stroke="#e5e7eb"/>
+<text x="78" y="295.00" text-anchor="end" font-family="sans-serif" font-size="12">30</text>
+<line x1="558.00" y1="60" x2="558.00" y2="445" stroke="#e5e7eb"/>
+<text x="558.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">16.2</text>
+<line x1="90" y1="214.00" x2="870" y2="214.00" stroke="#e5e7eb"/>
+<text x="78" y="218.00" text-anchor="end" font-family="sans-serif" font-size="12">48</text>
+<line x1="714.00" y1="60" x2="714.00" y2="445" stroke="#e5e7eb"/>
+<text x="714.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">21.6</text>
+<line x1="90" y1="137.00" x2="870" y2="137.00" stroke="#e5e7eb"/>
+<text x="78" y="141.00" text-anchor="end" font-family="sans-serif" font-size="12">66.1</text>
+<line x1="870.00" y1="60" x2="870.00" y2="445" stroke="#e5e7eb"/>
+<text x="870.00" y="469" text-anchor="middle" font-family="sans-serif" font-size="12">27</text>
+<line x1="90" y1="60.00" x2="870" y2="60.00" stroke="#e5e7eb"/>
+<text x="78" y="64.00" text-anchor="end" font-family="sans-serif" font-size="12">84.2</text>
+<line x1="90" y1="445" x2="870" y2="445" stroke="#111827"/>
+<line x1="90" y1="60" x2="90" y2="445" stroke="#111827"/>
+<text x="480.0" y="502" text-anchor="middle" font-family="sans-serif" font-size="14">unused capacity t</text>
+<text transform="translate(22 252.5) rotate(-90)" text-anchor="middle" font-family="sans-serif" font-size="14">saved dimensions</text>
+<polyline points="90.00,418.45 118.89,86.55 147.78,265.27 292.22,86.55 378.89,265.27 870.00,86.55" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="90.00" cy="418.45" r="4" fill="#2563eb"/>
+<circle cx="118.89" cy="86.55" r="4" fill="#2563eb"/>
+<circle cx="147.78" cy="265.27" r="4" fill="#2563eb"/>
+<circle cx="292.22" cy="86.55" r="4" fill="#2563eb"/>
+<circle cx="378.89" cy="265.27" r="4" fill="#2563eb"/>
+<circle cx="870.00" cy="86.55" r="4" fill="#2563eb"/>
+<line x1="102" y1="60" x2="124" y2="60" stroke="#2563eb" stroke-width="3"/>
+<text x="130" y="64" font-family="sans-serif" font-size="12">columns saved</text>
+<polyline points="90.00,418.45 118.89,409.94 147.78,401.43 292.22,358.88 378.89,333.35 870.00,188.67" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="90.00" cy="418.45" r="4" fill="#dc2626"/>
+<circle cx="118.89" cy="409.94" r="4" fill="#dc2626"/>
+<circle cx="147.78" cy="401.43" r="4" fill="#dc2626"/>
+<circle cx="292.22" cy="358.88" r="4" fill="#dc2626"/>
+<circle cx="378.89" cy="333.35" r="4" fill="#dc2626"/>
+<circle cx="870.00" cy="188.67" r="4" fill="#dc2626"/>
+<line x1="102" y1="78" x2="124" y2="78" stroke="#dc2626" stroke-width="3"/>
+<text x="130" y="82" font-family="sans-serif" font-size="12">rank saved</text>
+</svg>

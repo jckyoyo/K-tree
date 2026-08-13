@@ -1,0 +1,12 @@
+{
+  "run_name": "publication-template",
+  "solver": {"time_limit": 600, "threads": 1},
+  "experiments": {
+    "correctness": {"enabled": true, "instances": 20, "families": ["erdos_renyi", "geometric", "grid", "planted"], "n": 6, "p": 0.65, "delta": 4, "max_trees": 10000, "max_families": 5000000, "max_parity_candidates": 2000000},
+    "budget_curve": {"enabled": true, "families": ["geometric", "erdos_renyi", "grid", "planted"], "n": 20, "k": 4, "r": 3, "radius": 0.35, "p": 0.24, "shortcuts": 8, "plant_delta": 12, "extra_edges": 15, "seed": 22, "max_delta": 40, "step": 2},
+    "mds_compression": {"enabled": true, "n_values": [10, 20, 40, 80], "p": 0.25, "k": 3, "materialize": false},
+    "source_defect": {"enabled": true, "trials": 20, "n": 3, "p": 1.0, "k": 2, "delta": 1, "greedy_repetitions": 100, "max_nodes": 5000000},
+    "r2_scaling": {"enabled": true, "families": ["erdos_renyi", "geometric", "grid", "planted"], "n_values": [10, 20, 40, 80], "p": 0.2, "radius": 0.3, "shortcuts": 12, "extra_edges": 20, "k": 3, "delta": 20, "weight_mode": "uniform"},
+    "hardness": {"enabled": true, "r0": 4, "k": 5, "q_values": [1, 2, 3, 4], "extra_sets": 2}
+  }
+}

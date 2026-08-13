@@ -1,0 +1,144 @@
+{
+  "name": "budget_planted_n8_k2_r3_d4_s25_d0",
+  "k": 2,
+  "r": 3,
+  "delta": 0,
+  "metadata": {},
+  "graph": {
+    "n": 8,
+    "name": "planted_n8_k2_r3_d4_s25",
+    "metadata": {
+      "family": "planted",
+      "seed": 25,
+      "k": 2,
+      "r": 3,
+      "requested_delta": 4,
+      "planted_shared": 1,
+      "planted_trees": [
+        [
+          11,
+          8,
+          5,
+          3,
+          0,
+          7,
+          14
+        ],
+        [
+          9,
+          2,
+          1,
+          10,
+          15,
+          13,
+          0
+        ]
+      ],
+      "weight_mode": "uniform"
+    },
+    "edges": [
+      {
+        "u": 0,
+        "v": 1,
+        "weight": 94,
+        "label": "e0"
+      },
+      {
+        "u": 0,
+        "v": 2,
+        "weight": 6,
+        "label": "e1"
+      },
+      {
+        "u": 0,
+        "v": 3,
+        "weight": 70,
+        "label": "e2"
+      },
+      {
+        "u": 1,
+        "v": 3,
+        "weight": 23,
+        "label": "e3"
+      },
+      {
+        "u": 1,
+        "v": 7,
+        "weight": 10,
+        "label": "e4"
+      },
+      {
+        "u": 2,
+        "v": 5,
+        "weight": 75,
+        "label": "e5"
+      },
+      {
+        "u": 2,
+        "v": 6,
+        "weight": 29,
+        "label": "e6"
+      },
+      {
+        "u": 2,
+        "v": 7,
+        "weight": 99,
+        "label": "e7"
+      },
+      {
+        "u": 3,
+        "v": 4,
+        "weight": 55,
+        "label": "e8"
+      },
+      {
+        "u": 3,
+        "v": 6,
+        "weight": 72,
+        "label": "e9"
+      },
+      {
+        "u": 3,
+        "v": 7,
+        "weight": 58,
+        "label": "e10"
+      },
+      {
+        "u": 4,
+        "v": 5,
+        "weight": 56,
+        "label": "e11"
+      },
+      {
+        "u": 4,
+        "v": 6,
+        "weight": 64,
+        "label": "e12"
+      },
+      {
+        "u": 4,
+        "v": 7,
+        "weight": 79,
+        "label": "e13"
+      },
+      {
+        "u": 5,
+        "v": 6,
+        "weight": 65,
+        "label": "e14"
+      },
+      {
+        "u": 5,
+        "v": 7,
+        "weight": 84,
+        "label": "e15"
+      },
+      {
+        "u": 6,
+        "v": 7,
+        "weight": 62,
+        "label": "e16"
+      }
+    ]
+  }
+}

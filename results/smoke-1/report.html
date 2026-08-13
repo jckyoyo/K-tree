@@ -1,0 +1,96 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>k-spanning experiments</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:1280px;margin:auto;padding:28px;color:#172033;background:#f8fafc}
+h1,h2{color:#0f172a} .card{background:white;border:1px solid #dbe2ea;border-radius:12px;padding:20px;margin:18px 0}
+table{border-collapse:collapse;font-size:12px;background:white} th,td{border:1px solid #dbe2ea;padding:6px 8px;text-align:right;white-space:nowrap} th{background:#eef2ff}
+.table-wrap{overflow:auto;max-height:520px} figure{background:white;border:1px solid #dbe2ea;border-radius:12px;padding:12px} img{max-width:100%} code,pre{background:#eef2f7;padding:2px 5px;border-radius:4px}
+</style></head><body>
+<h1>Bounded-overlap spanning-tree experiments</h1>
+<div class="card"><h2>Run summary</h2><pre>{
+  &quot;run_name&quot;: &quot;smoke-1&quot;,
+  &quot;records&quot;: 35,
+  &quot;status_counts&quot;: {
+    &quot;optimal&quot;: 23,
+    &quot;infeasible&quot;: 2,
+    &quot;measurement&quot;: 8,
+    &quot;time_limit&quot;: 2
+  },
+  &quot;wall_seconds&quot;: 31.474083423614502,
+  &quot;gurobi_cl&quot;: &quot;C:\\gurobi1301\\win64\\bin\\gurobi_cl.EXE&quot;,
+  &quot;config&quot;: {
+    &quot;run_name&quot;: &quot;smoke&quot;,
+    &quot;solver&quot;: {
+      &quot;time_limit&quot;: 15,
+      &quot;threads&quot;: 1
+    },
+    &quot;experiments&quot;: {
+      &quot;correctness&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;instances&quot;: 2,
+        &quot;n&quot;: 4,
+        &quot;p&quot;: 0.65,
+        &quot;delta&quot;: 2,
+        &quot;max_trees&quot;: 1000,
+        &quot;max_families&quot;: 300000,
+        &quot;parity_max_m&quot;: 6,
+        &quot;max_parity_candidates&quot;: 300000
+      },
+      &quot;budget_curve&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;n&quot;: 7,
+        &quot;k&quot;: 2,
+        &quot;r&quot;: 3,
+        &quot;radius&quot;: 0.55,
+        &quot;seed&quot;: 22,
+        &quot;max_delta&quot;: 6,
+        &quot;step&quot;: 1
+      },
+      &quot;mds_compression&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;n_values&quot;: [
+          5,
+          7
+        ],
+        &quot;p&quot;: 0.6,
+        &quot;k&quot;: 2,
+        &quot;materialize&quot;: true
+      },
+      &quot;source_defect&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;trials&quot;: 2,
+        &quot;n&quot;: 3,
+        &quot;p&quot;: 1.0,
+        &quot;k&quot;: 1,
+        &quot;delta&quot;: 3,
+        &quot;greedy_repetitions&quot;: 8,
+        &quot;max_nodes&quot;: 500000
+      },
+      &quot;r2_scaling&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;n_values&quot;: [
+          6,
+          8
+        ],
+        &quot;p&quot;: 0.5,
+        &quot;k&quot;: 2,
+        &quot;delta&quot;: 4,
+        &quot;weight_mode&quot;: &quot;ties&quot;
+      },
+      &quot;hardness&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;r0&quot;: 4,
+        &quot;k&quot;: 5,
+        &quot;q_values&quot;: [
+          1,
+          2
+        ],
+        &quot;extra_sets&quot;: 0
+      }
+    }
+  },
+  &quot;methodological_note&quot;: &quot;MILP formulations are exact reference implementations, not implementations of Frank or Iwata-Kobayashi.&quot;
+}</pre></div>
+<div class="card"><h2>Figures</h2><figure><img src='figures/budget_cost.svg'><figcaption>budget_cost</figcaption></figure><figure><img src='figures/mds_savings.svg'><figcaption>mds_savings</figcaption></figure><figure><img src='figures/source_defect.svg'><figcaption>source_defect</figcaption></figure><figure><img src='figures/r2_scaling.svg'><figcaption>r2_scaling</figcaption></figure></div>
+<div class="card"><h2>budget_curve</h2><div class='table-wrap'><table><thead><tr><th>best_bound</th><th>delta</th><th>experiment</th><th>family</th><th>gap</th><th>instance</th><th>instance_group</th><th>k</th><th>m</th><th>max_multiplicity</th><th>method</th><th>n</th><th>objective</th><th>r</th><th>runtime_seconds</th><th>shared_edges</th><th>solver_nodes</th><th>status</th><th>validation_errors</th></tr></thead><tbody><tr><td></td><td>0</td><td>budget_curve</td><td>geometric</td><td></td><td>budget_geo_n7_r0.55_s22_d0</td><td>geo_n7_r0.55_s22</td><td>2</td><td>10</td><td></td><td>direct_milp</td><td>7</td><td></td><td>3</td><td>0.024568300010287203</td><td></td><td>0.0</td><td>infeasible</td><td></td></tr><tr><td></td><td>1</td><td>budget_curve</td><td>geometric</td><td></td><td>budget_geo_n7_r0.55_s22_d1</td><td>geo_n7_r0.55_s22</td><td>2</td><td>10</td><td></td><td>direct_milp</td><td>7</td><td></td><td>3</td><td>0.02175659999193158</td><td></td><td>0.0</td><td>infeasible</td><td></td></tr><tr><td>6340.0</td><td>2</td><td>budget_curve</td><td>geometric</td><td>0.0</td><td>budget_geo_n7_r0.55_s22_d2</td><td>geo_n7_r0.55_s22</td><td>2</td><td>10</td><td>2</td><td>direct_milp</td><td>7</td><td>6340.0</td><td>3</td><td>0.024377599998842925</td><td>2</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td>6083.0</td><td>3</td><td>budget_curve</td><td>geometric</td><td>0.0</td><td>budget_geo_n7_r0.55_s22_d3</td><td>geo_n7_r0.55_s22</td><td>2</td><td>10</td><td>2</td><td>direct_milp</td><td>7</td><td>6083.0</td><td>3</td><td>0.027688800008036196</td><td>3</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td>5828.0</td><td>4</td><td>budget_curve</td><td>geometric</td><td>0.0</td><td>budget_geo_n7_r0.55_s22_d4</td><td>geo_n7_r0.55_s22</td><td>2</td><td>10</td><td>2</td><td>direct_milp</td><td>7</td><td>5828.0</td><td>3</td><td>0.0308361000061268</td><td>4</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td>5763.0</td><td>5</td><td>budget_curve</td><td>geometric</td><td>0.0</td><td>budget_geo_n7_r0.55_s22_d5</td><td>geo_n7_r0.55_s22</td><td>2</td><td>10</td><td>2</td><td>direct_milp</td><td>7</td><td>5763.0</td><td>3</td><td>0.028647500002989545</td><td>5</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td>5718.0</td><td>6</td><td>budget_curve</td><td>geometric</td><td>0.0</td><td>budget_geo_n7_r0.55_s22_d6</td><td>geo_n7_r0.55_s22</td><td>2</td><td>10</td><td>2</td><td>direct_milp</td><td>7</td><td>5718.0</td><td>3</td><td>0.029566700002760626</td><td>6</td><td>1.0</td><td>optimal</td><td></td></tr></tbody></table></div></div><div class="card"><h2>correctness</h2><div class='table-wrap'><table><thead><tr><th>best_bound</th><th>delta</th><th>experiment</th><th>family</th><th>gap</th><th>instance</th><th>k</th><th>m</th><th>max_multiplicity</th><th>method</th><th>n</th><th>objective</th><th>r</th><th>runtime_seconds</th><th>shared_edges</th><th>solver_nodes</th><th>status</th><th>validation_errors</th></tr></thead><tbody><tr><td></td><td>2</td><td>correctness</td><td>erdos_renyi</td><td></td><td>correct_0_r2</td><td>2</td><td>4</td><td>2</td><td>exhaustive</td><td>4</td><td>18.0</td><td>2</td><td>0.00010730000212788582</td><td>2</td><td></td><td>optimal</td><td></td></tr><tr><td>18.0</td><td>2</td><td>correctness</td><td>erdos_renyi</td><td>0.0</td><td>correct_0_r2</td><td>2</td><td>4</td><td>2</td><td>direct_milp</td><td>4</td><td>18.0</td><td>2</td><td>0.027924199996050447</td><td>2</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td>18.0</td><td>2</td><td>correctness</td><td>erdos_renyi</td><td>0.0</td><td>correct_0_r2</td><td>2</td><td>4</td><td>2</td><td>r2_copy_milp</td><td>4</td><td>18.0</td><td>2</td><td>0.026050499989651144</td><td>2</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td></td><td>2</td><td>correctness</td><td>erdos_renyi</td><td></td><td>correct_0_r3</td><td>2</td><td>4</td><td>2</td><td>exhaustive</td><td>4</td><td>18.0</td><td>3</td><td>5.909999890718609e-05</td><td>2</td><td></td><td>optimal</td><td></td></tr><tr><td>18.0</td><td>2</td><td>correctness</td><td>erdos_renyi</td><td>0.0</td><td>correct_0_r3</td><td>2</td><td>4</td><td>2</td><td>direct_milp</td><td>4</td><td>18.0</td><td>3</td><td>0.024305400002049282</td><td>2</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td></td><td>2</td><td>correctness</td><td>erdos_renyi</td><td></td><td>correct_1_r2</td><td>2</td><td>4</td><td>2</td><td>exhaustive</td><td>4</td><td>10.0</td><td>2</td><td>4.730001091957092e-05</td><td>2</td><td></td><td>optimal</td><td></td></tr><tr><td>10.0</td><td>2</td><td>correctness</td><td>erdos_renyi</td><td>0.0</td><td>correct_1_r2</td><td>2</td><td>4</td><td>2</td><td>direct_milp</td><td>4</td><td>10.0</td><td>2</td><td>0.023167400009697303</td><td>2</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td>10.0</td><td>2</td><td>correctness</td><td>erdos_renyi</td><td>0.0</td><td>correct_1_r2</td><td>2</td><td>4</td><td>2</td><td>r2_copy_milp</td><td>4</td><td>10.0</td><td>2</td><td>0.024458599989884533</td><td>2</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td></td><td>2</td><td>correctness</td><td>erdos_renyi</td><td></td><td>correct_1_r3</td><td>2</td><td>4</td><td>2</td><td>exhaustive</td><td>4</td><td>10.0</td><td>3</td><td>5.7199998991563916e-05</td><td>2</td><td></td><td>optimal</td><td></td></tr><tr><td>10.0</td><td>2</td><td>correctness</td><td>erdos_renyi</td><td>0.0</td><td>correct_1_r3</td><td>2</td><td>4</td><td>2</td><td>direct_milp</td><td>4</td><td>10.0</td><td>3</td><td>0.0237524999974994</td><td>2</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td></td><td>1</td><td>correctness</td><td></td><td></td><td>correct_parity_triangle</td><td>2</td><td>3</td><td>2</td><td>exhaustive</td><td>3</td><td>7.0</td><td>3</td><td>6.679999933112413e-05</td><td>1</td><td></td><td>optimal</td><td></td></tr><tr><td>7.0</td><td>1</td><td>correctness</td><td></td><td>0.0</td><td>correct_parity_triangle</td><td>2</td><td>3</td><td>2</td><td>direct_milp</td><td>3</td><td>7.0</td><td>3</td><td>0.02361659999587573</td><td>1</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td></td><td>1</td><td>correctness</td><td></td><td></td><td>correct_parity_triangle</td><td>2</td><td>3</td><td>2</td><td>r3_parity_enumeration</td><td>3</td><td>7.0</td><td>3</td><td>0.15737599998828955</td><td>1</td><td></td><td>optimal</td><td></td></tr></tbody></table></div></div><div class="card"><h2>hardness</h2><div class='table-wrap'><table><thead><tr><th>best_bound</th><th>delta</th><th>experiment</th><th>family</th><th>gap</th><th>global_identity_lhs</th><th>global_identity_rhs</th><th>instance</th><th>k</th><th>m</th><th>max_multiplicity</th><th>method</th><th>n</th><th>objective</th><th>q</th><th>r</th><th>runtime_seconds</th><th>shared_edges</th><th>solver_nodes</th><th>status</th><th>validation_errors</th><th>xcd_yes</th></tr></thead><tbody><tr><td>80.0</td><td>1</td><td>hardness</td><td>exact_cover_reduction</td><td>0.0</td><td>3</td><td>3</td><td>hard_q1_yes</td><td>5</td><td>77</td><td>4</td><td>direct_milp</td><td>17</td><td>80.0</td><td>1</td><td>4</td><td>0.6410456999874441</td><td>1</td><td>153.0</td><td>optimal</td><td></td><td>True</td></tr><tr><td></td><td>2</td><td>hardness</td><td>exact_cover_reduction</td><td></td><td>6</td><td>6</td><td>hard_q2_yes</td><td>5</td><td>129</td><td></td><td>direct_milp</td><td>28</td><td></td><td>2</td><td>4</td><td>15.032750800004578</td><td></td><td>5784.0</td><td>time_limit</td><td></td><td>True</td></tr><tr><td></td><td>2</td><td>hardness</td><td>exact_cover_reduction</td><td></td><td>6</td><td>6</td><td>hard_q2_no</td><td>5</td><td>109</td><td></td><td>direct_milp</td><td>24</td><td></td><td>2</td><td>4</td><td>15.030299200006993</td><td></td><td>6412.0</td><td>time_limit</td><td></td><td>False</td></tr></tbody></table></div></div><div class="card"><h2>mds_compression</h2><div class='table-wrap'><table><thead><tr><th>columns_saved</th><th>compressed_columns</th><th>compressed_dense_entries</th><th>compressed_lines</th><th>compressed_rank</th><th>compressed_structural_nnz_upper</th><th>construction_seconds</th><th>delta</th><th>experiment</th><th>h</th><th>instance</th><th>k</th><th>lines_saved</th><th>m</th><th>n</th><th>occurrence_target</th><th>prime</th><th>rank_saved</th><th>standard_columns</th><th>standard_lines</th><th>standard_rank</th><th>t</th></tr></thead><tbody><tr><td>0</td><td>84</td><td>2184</td><td>42</td><td>26</td><td>936</td><td>0.00016619999951217324</td><td>1</td><td>mds_compression</td><td>18</td><td>mds_n5_d1</td><td>2</td><td>0</td><td>6</td><td>5</td><td>8</td><td>19</td><td>0</td><td>84</td><td>42</td><td>26</td><td>0</td></tr><tr><td>36</td><td>84</td><td>2016</td><td>42</td><td>24</td><td>840</td><td>0.00013329999637790024</td><td>2</td><td>mds_compression</td><td>16</td><td>mds_n5_d2</td><td>2</td><td>18</td><td>6</td><td>5</td><td>8</td><td>19</td><td>4</td><td>120</td><td>60</td><td>28</td><td>2</td></tr><tr><td>36</td><td>84</td><td>1344</td><td>42</td><td>16</td><td>456</td><td>0.00011909999011550099</td><td>6</td><td>mds_compression</td><td>8</td><td>mds_n5_d6</td><td>2</td><td>18</td><td>6</td><td>5</td><td>8</td><td>19</td><td>20</td><td>120</td><td>60</td><td>36</td><td>10</td></tr><tr><td>78</td><td>182</td><td>9100</td><td>91</td><td>50</td><td>4108</td><td>0.0004453000001376495</td><td>0</td><td>mds_compression</td><td>38</td><td>mds_n7_d0</td><td>2</td><td>39</td><td>13</td><td>7</td><td>12</td><td>41</td><td>2</td><td>260</td><td>130</td><td>52</td><td>1</td></tr><tr><td>78</td><td>182</td><td>8008</td><td>91</td><td>44</td><td>3484</td><td>0.0003463999892119318</td><td>3</td><td>mds_compression</td><td>32</td><td>mds_n7_d3</td><td>2</td><td>39</td><td>13</td><td>7</td><td>12</td><td>41</td><td>14</td><td>260</td><td>130</td><td>58</td><td>7</td></tr><tr><td>78</td><td>182</td><td>4368</td><td>91</td><td>24</td><td>1404</td><td>0.00026250000519212335</td><td>13</td><td>mds_compression</td><td>12</td><td>mds_n7_d13</td><td>2</td><td>39</td><td>13</td><td>7</td><td>12</td><td>41</td><td>54</td><td>260</td><td>130</td><td>78</td><td>27</td></tr></tbody></table></div></div><div class="card"><h2>r2_scaling</h2><div class='table-wrap'><table><thead><tr><th>best_bound</th><th>delta</th><th>experiment</th><th>family</th><th>gap</th><th>instance</th><th>k</th><th>m</th><th>max_multiplicity</th><th>method</th><th>n</th><th>objective</th><th>r</th><th>runtime_seconds</th><th>shared_edges</th><th>solver_nodes</th><th>status</th><th>validation_errors</th></tr></thead><tbody><tr><td>19.0</td><td>4</td><td>r2_scaling</td><td>erdos_renyi</td><td>0.0</td><td>r2scale_n6</td><td>2</td><td>9</td><td>2</td><td>direct_milp</td><td>6</td><td>19.0</td><td>2</td><td>0.0258620999957202</td><td>4</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td>19.0</td><td>4</td><td>r2_scaling</td><td>erdos_renyi</td><td>0.0</td><td>r2scale_n6</td><td>2</td><td>9</td><td>2</td><td>r2_copy_milp</td><td>6</td><td>19.0</td><td>2</td><td>0.02517119998810813</td><td>4</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td>26.0</td><td>4</td><td>r2_scaling</td><td>erdos_renyi</td><td>0.0</td><td>r2scale_n8</td><td>2</td><td>16</td><td>2</td><td>direct_milp</td><td>8</td><td>26.0</td><td>2</td><td>0.03041559999110177</td><td>4</td><td>1.0</td><td>optimal</td><td></td></tr><tr><td>26.0</td><td>4</td><td>r2_scaling</td><td>erdos_renyi</td><td>0.0</td><td>r2scale_n8</td><td>2</td><td>16</td><td>2</td><td>r2_copy_milp</td><td>8</td><td>26.0</td><td>2</td><td>0.0315077000122983</td><td>4</td><td>1.0</td><td>optimal</td><td></td></tr></tbody></table></div></div><div class="card"><h2>source_defect</h2><div class='table-wrap'><table><thead><tr><th>delta</th><th>experiment</th><th>greedy_max</th><th>greedy_min</th><th>greedy_sources</th><th>instance</th><th>k</th><th>m</th><th>n</th><th>nu_pi</th><th>search_nodes</th><th>sigma_pi</th><th>trial</th></tr></thead><tbody><tr><td>3</td><td>source_defect</td><td>4</td><td>2</td><td>3.25</td><td>source_0</td><td>1</td><td>3</td><td>3</td><td>2</td><td>122</td><td>0</td><td>0</td></tr><tr><td>3</td><td>source_defect</td><td>4</td><td>4</td><td>4</td><td>source_1</td><td>1</td><td>3</td><td>3</td><td>2</td><td>122</td><td>0</td><td>1</td></tr></tbody></table></div></div>
+</body></html>

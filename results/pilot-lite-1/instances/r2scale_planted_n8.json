@@ -1,0 +1,144 @@
+{
+  "name": "r2scale_planted_n8",
+  "k": 2,
+  "r": 2,
+  "delta": 8,
+  "metadata": {},
+  "graph": {
+    "n": 8,
+    "name": "planted_n8_k2_r2_d8_s6300",
+    "metadata": {
+      "family": "planted",
+      "seed": 6300,
+      "k": 2,
+      "r": 2,
+      "requested_delta": 8,
+      "planted_shared": 2,
+      "planted_trees": [
+        [
+          15,
+          8,
+          16,
+          14,
+          5,
+          3,
+          11
+        ],
+        [
+          9,
+          10,
+          14,
+          4,
+          12,
+          11,
+          0
+        ]
+      ],
+      "weight_mode": "uniform"
+    },
+    "edges": [
+      {
+        "u": 0,
+        "v": 1,
+        "weight": 33,
+        "label": "e0"
+      },
+      {
+        "u": 0,
+        "v": 2,
+        "weight": 85,
+        "label": "e1"
+      },
+      {
+        "u": 0,
+        "v": 5,
+        "weight": 25,
+        "label": "e2"
+      },
+      {
+        "u": 0,
+        "v": 6,
+        "weight": 58,
+        "label": "e3"
+      },
+      {
+        "u": 0,
+        "v": 7,
+        "weight": 61,
+        "label": "e4"
+      },
+      {
+        "u": 1,
+        "v": 2,
+        "weight": 70,
+        "label": "e5"
+      },
+      {
+        "u": 1,
+        "v": 3,
+        "weight": 62,
+        "label": "e6"
+      },
+      {
+        "u": 2,
+        "v": 3,
+        "weight": 79,
+        "label": "e7"
+      },
+      {
+        "u": 2,
+        "v": 5,
+        "weight": 33,
+        "label": "e8"
+      },
+      {
+        "u": 2,
+        "v": 6,
+        "weight": 48,
+        "label": "e9"
+      },
+      {
+        "u": 2,
+        "v": 7,
+        "weight": 50,
+        "label": "e10"
+      },
+      {
+        "u": 3,
+        "v": 4,
+        "weight": 73,
+        "label": "e11"
+      },
+      {
+        "u": 4,
+        "v": 5,
+        "weight": 35,
+        "label": "e12"
+      },
+      {
+        "u": 4,
+        "v": 6,
+        "weight": 33,
+        "label": "e13"
+      },
+      {
+        "u": 4,
+        "v": 7,
+        "weight": 45,
+        "label": "e14"
+      },
+      {
+        "u": 5,
+        "v": 7,
+        "weight": 69,
+        "label": "e15"
+      },
+      {
+        "u": 6,
+        "v": 7,
+        "weight": 38,
+        "label": "e16"
+      }
+    ]
+  }
+}

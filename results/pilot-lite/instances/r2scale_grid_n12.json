@@ -1,0 +1,147 @@
+{
+  "name": "r2scale_grid_n12",
+  "k": 2,
+  "r": 2,
+  "delta": 8,
+  "metadata": {},
+  "graph": {
+    "n": 12,
+    "name": "grid_3x4_q4_s6201",
+    "metadata": {
+      "family": "grid_shortcuts",
+      "rows": 3,
+      "cols": 4,
+      "shortcuts": 4,
+      "seed": 6201,
+      "weight_mode": "uniform"
+    },
+    "edges": [
+      {
+        "u": 0,
+        "v": 1,
+        "weight": 69,
+        "label": "e0"
+      },
+      {
+        "u": 0,
+        "v": 3,
+        "weight": 15,
+        "label": "e1"
+      },
+      {
+        "u": 0,
+        "v": 4,
+        "weight": 77,
+        "label": "e2"
+      },
+      {
+        "u": 0,
+        "v": 5,
+        "weight": 25,
+        "label": "e3"
+      },
+      {
+        "u": 0,
+        "v": 9,
+        "weight": 91,
+        "label": "e4"
+      },
+      {
+        "u": 0,
+        "v": 10,
+        "weight": 54,
+        "label": "e5"
+      },
+      {
+        "u": 1,
+        "v": 2,
+        "weight": 35,
+        "label": "e6"
+      },
+      {
+        "u": 1,
+        "v": 5,
+        "weight": 70,
+        "label": "e7"
+      },
+      {
+        "u": 2,
+        "v": 3,
+        "weight": 56,
+        "label": "e8"
+      },
+      {
+        "u": 2,
+        "v": 6,
+        "weight": 97,
+        "label": "e9"
+      },
+      {
+        "u": 3,
+        "v": 7,
+        "weight": 48,
+        "label": "e10"
+      },
+      {
+        "u": 4,
+        "v": 5,
+        "weight": 33,
+        "label": "e11"
+      },
+      {
+        "u": 4,
+        "v": 8,
+        "weight": 19,
+        "label": "e12"
+      },
+      {
+        "u": 5,
+        "v": 6,
+        "weight": 41,
+        "label": "e13"
+      },
+      {
+        "u": 5,
+        "v": 9,
+        "weight": 8,
+        "label": "e14"
+      },
+      {
+        "u": 6,
+        "v": 7,
+        "weight": 55,
+        "label": "e15"
+      },
+      {
+        "u": 6,
+        "v": 10,
+        "weight": 82,
+        "label": "e16"
+      },
+      {
+        "u": 7,
+        "v": 11,
+        "weight": 33,
+        "label": "e17"
+      },
+      {
+        "u": 8,
+        "v": 9,
+        "weight": 41,
+        "label": "e18"
+      },
+      {
+        "u": 9,
+        "v": 10,
+        "weight": 34,
+        "label": "e19"
+      },
+      {
+        "u": 10,
+        "v": 11,
+        "weight": 99,
+        "label": "e20"
+      }
+    ]
+  }
+}

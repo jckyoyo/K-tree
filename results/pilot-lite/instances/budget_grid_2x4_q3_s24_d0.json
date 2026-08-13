@@ -1,0 +1,99 @@
+{
+  "name": "budget_grid_2x4_q3_s24_d0",
+  "k": 2,
+  "r": 3,
+  "delta": 0,
+  "metadata": {},
+  "graph": {
+    "n": 8,
+    "name": "grid_2x4_q3_s24",
+    "metadata": {
+      "family": "grid_shortcuts",
+      "rows": 2,
+      "cols": 4,
+      "shortcuts": 3,
+      "seed": 24,
+      "weight_mode": "uniform"
+    },
+    "edges": [
+      {
+        "u": 0,
+        "v": 1,
+        "weight": 4,
+        "label": "e0"
+      },
+      {
+        "u": 0,
+        "v": 4,
+        "weight": 67,
+        "label": "e1"
+      },
+      {
+        "u": 1,
+        "v": 2,
+        "weight": 22,
+        "label": "e2"
+      },
+      {
+        "u": 1,
+        "v": 5,
+        "weight": 63,
+        "label": "e3"
+      },
+      {
+        "u": 1,
+        "v": 7,
+        "weight": 95,
+        "label": "e4"
+      },
+      {
+        "u": 2,
+        "v": 3,
+        "weight": 57,
+        "label": "e5"
+      },
+      {
+        "u": 2,
+        "v": 4,
+        "weight": 88,
+        "label": "e6"
+      },
+      {
+        "u": 2,
+        "v": 6,
+        "weight": 39,
+        "label": "e7"
+      },
+      {
+        "u": 3,
+        "v": 7,
+        "weight": 64,
+        "label": "e8"
+      },
+      {
+        "u": 4,
+        "v": 5,
+        "weight": 11,
+        "label": "e9"
+      },
+      {
+        "u": 4,
+        "v": 6,
+        "weight": 88,
+        "label": "e10"
+      },
+      {
+        "u": 5,
+        "v": 6,
+        "weight": 98,
+        "label": "e11"
+      },
+      {
+        "u": 6,
+        "v": 7,
+        "weight": 33,
+        "label": "e12"
+      }
+    ]
+  }
+}
